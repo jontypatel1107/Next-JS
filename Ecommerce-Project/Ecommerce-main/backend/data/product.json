@@ -1,0 +1,3403 @@
+[
+  {
+    "name": "Cat Excuse Cap",
+    "description": "220 GSM 100% Cotton streetwear cap in Beige by Bonkers Corner.",
+    "price": 799,
+    "stock": 20,
+    "category": "accessories",
+    "subCategory": "caps",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "Free Size"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "White All Over Printed Oversized Exclusive Shirt",
+    "description": "Oversized fit collared shirt in breathable 83% Nylon, 17% Viscose (130 GSM) with button closure and all-over print.",
+    "price": 999,
+    "stock": 20,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.5,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Black Velvet Front Twisted Maxi Dress",
+    "description": "Black Velvet Front Twisted Maxi Dress with fit & flare silhouette, V-neck, full sleeves, and front slit.",
+    "price": 1079,
+    "stock": 12,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Peach Washed Structured Checks Shirt",
+    "description": "Peach Washed Structured Checks Shirt in Pink by Powerlook.",
+    "price": 1399,
+    "stock": 16,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Double Line Track Jacket",
+    "description": "410 GSM heavyweight 80% Cotton 20% Polyester track jacket in Blue.",
+    "price": 1499,
+    "stock": 14,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1608063615781-e2ef8c73d114?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Grey & Black Textured Striped Slim Fit Shirt",
+    "description": "Color : Grey & Black Fabric : Cotton Poly Fit : Slim Fit Collar : Spread Collar Design Pattern: Textured Stripes & Checks Sleeves : Long Sleeves with Buttoned Cuffs Pocket : Chest pocket with Metal bear logo Hem : A curved hem provides a cl",
+    "price": 1609,
+    "stock": 12,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Navy Dusk Relaxed Fit Jeans",
+    "description": "80% Cotton 20% Recycled Cotton relaxed-fit denim jeans in Blue.",
+    "price": 1799,
+    "stock": 16,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Dragon Motif Oversized T-Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1199,
+    "stock": 14,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Grey Velvet Front Slit Maxi Dress",
+    "description": "Grey Velvet Front Slit Maxi Dress with fit & flare silhouette, V-neck, full sleeves, and flared hemline.",
+    "price": 1079,
+    "stock": 12,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Mafia SS Chain",
+    "description": "Minimalist silver-tone stainless steel necklace designed to elevate casual shirting and everyday tailoring.",
+    "price": 899,
+    "stock": 18,
+    "category": "accessories",
+    "subCategory": "chains",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Silver)"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Grey Textured - Corduroy Pant",
+    "description": "Breathable 100% cotton corduroy trousers in Grey with distinct ribbed weave and structured tailored silhouette.",
+    "price": 1099,
+    "stock": 16,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Navy Emboidered T-Shirt",
+    "description": "Navy Emboidered T-Shirt in Blue by Powerlook.",
+    "price": 1599,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Nomad Mustard Bomber Jacket",
+    "description": "Regular-fit full-sleeve Nylon bomber jacket in Mustard with collar neck.",
+    "price": 2299,
+    "stock": 14,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1608063615781-e2ef8c73d114?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Sandal Cream Stripes -Full-Cotton Linen Shirt",
+    "description": "Breathable Summer Collection slim-fit 100% cotton linen shirt in Sandal with spread collar, full sleeves, curved hem, and single patch pocket.",
+    "price": 1045,
+    "stock": 16,
+    "category": "shirting",
+    "subCategory": "linen",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Embroidered Patch Oversized Sweatshirt (Beige)",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1699,
+    "stock": 17,
+    "category": "knitwear",
+    "subCategory": "sweatshirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Navy Fleece Wide Leg Track Pants",
+    "description": "Navy Fleece Wide Leg Track Pants in 60% Cotton 40% Polyester with comfort fit and drawstring waist.",
+    "price": 599,
+    "stock": 15,
+    "category": "womenswear",
+    "subCategory": "trousers",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-The Natural Form Botanical Oversized T-Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1199,
+    "stock": 15,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Navy Solid Crew Neck Sweatshirt",
+    "description": "Product Type : Sweatshirt Color: Navy Material : 55% Polyester, 40% Cotton & 5% Spandex Pattern : Solid Fit: Relaxed Fit Closure : Pull-on Neck : Crew Neck with ribbed collar Sleeves : Full sleeves with Ribbed Cuffs Hem: Ribbed hem for adde",
+    "price": 2799,
+    "stock": 12,
+    "category": "knitwear",
+    "subCategory": "sweatshirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Natural Embroidered Kurta Regular Fit Shirt",
+    "description": "Natural Embroidered Kurta Regular Fit Shirt in White by Powerlook.",
+    "price": 1499,
+    "stock": 20,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Light Blue Straight Fit Stretch Jeans",
+    "description": "Color : Light Blue Material : 99% Cotton,2% Elastane Fit : Straight Fit Pockets : Standard 5-pocket style Stretch : Slight stretch for added comfort Effect : Whiskering detail for a worn-in look Rise : Mid-rise, sits comfortably on the wais",
+    "price": 1689,
+    "stock": 20,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Olive All Over Print Shirt",
+    "description": "100% Cotton oversized fit half-sleeve shirt in Olive & Brown with regular collar neck.",
+    "price": 999,
+    "stock": 22,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Olive Panel Code Barrel Pants",
+    "description": "380 GSM 100% Cotton barrel-fit panelled trousers in Olive.",
+    "price": 1799,
+    "stock": 14,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Brown 100% Cotton Regular Fit Shirt",
+    "description": "Color : Brown Fabric :100% Cotton Fit : Regular Fit Collar : Spread Collar Sleeves : Long sleeves with Buttoned Cuff Pocket : Chest pocket with Metal bear logo Pattern: Woven Checked Design with Textured Effect Occasion : Perfect for office",
+    "price": 1519,
+    "stock": 13,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Cuban SS Chain",
+    "description": "Classic stainless steel Cuban link chain with secure hook lock clasp.",
+    "price": 720,
+    "stock": 20,
+    "category": "accessories",
+    "subCategory": "chains",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Stainless Steel)"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Royal Blue Bell Bottom Knitted Pants",
+    "description": "Royal Blue Bell Bottom Knitted Pants in Karera Crepe with slim fit and flared leg silhouette.",
+    "price": 539,
+    "stock": 15,
+    "category": "womenswear",
+    "subCategory": "trousers",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Under Porcelain Skies Oversized T-Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1299,
+    "stock": 16,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Beige Baggy Washed Jeans",
+    "description": "Beige Baggy Washed Jeans in Beige by Powerlook.",
+    "price": 1699,
+    "stock": 15,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Burgundy & Black Line Checks - Full Sleeve Shirt",
+    "description": "Soft breathable casual cotton shirt in Burgundy & Black line checks with classic button-down front and functional chest pocket.",
+    "price": 1099,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Maroon Glitter Halter Neck Tapered Jumpsuit",
+    "description": "Maroon Glitter Halter Neck Tapered Jumpsuit with ankle-length regular fit and zipper closure.",
+    "price": 749,
+    "stock": 12,
+    "category": "womenswear",
+    "subCategory": "jumpsuits",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Navy Textured - Corduroy Pant",
+    "description": "Breathable 100% cotton corduroy trousers in Navy with distinct ribbed weave and structured tailored silhouette.",
+    "price": 1099,
+    "stock": 16,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Light Onion 100% Linen Shirt",
+    "description": "Light Onion 100% Linen Shirt in Maroon by Powerlook.",
+    "price": 1999,
+    "stock": 22,
+    "category": "shirting",
+    "subCategory": "linen",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Linear Blue Zip Knit Top",
+    "description": "100% Cotton knit zip-up top in Blue by Bonkers Corner.",
+    "price": 1499,
+    "stock": 16,
+    "category": "womenswear",
+    "subCategory": "tops",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Risen Dragon Oversized T-Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1199,
+    "stock": 17,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Light Yellow Solid Crew Neck Sweatshirt",
+    "description": "Product Type : Sweatshirt Color: Light Yellow Material : 55% Polyester, 40% Cotton & 5% Spandex Pattern : Solid Fit: Relaxed Fit Closure : Pull-on Neck : Crew Neck with ribbed collar Sleeves : Full sleeves with Ribbed Cuffs Hem: Ribbed hem ",
+    "price": 2799,
+    "stock": 13,
+    "category": "knitwear",
+    "subCategory": "sweatshirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Contrast Piping Baggy Joggers (Blue)",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1699,
+    "stock": 15,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "White Herringbone Slim Fit Casual Shirt",
+    "description": "Color : White Fabric : 100% Cotton Fit : Slim Fit Pattern : Woven Herringbone Design Collar : Button-Down Collar Design Sleeves : Long sleeves with Buttoned Cuff Pocket : Patch pocket with Metal bear logo Occasion : Perfect for office wear,",
+    "price": 1519,
+    "stock": 14,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Rattle Square Chain",
+    "description": "Versatile silver stainless steel square-link chain suited for day-to-night layering.",
+    "price": 799,
+    "stock": 16,
+    "category": "accessories",
+    "subCategory": "chains",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1622434641406-a158123450f9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Silver)"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Blue Embroidered Checks Shirt",
+    "description": "Blue Embroidered Checks Shirt in Blue by Powerlook.",
+    "price": 1499,
+    "stock": 15,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women White Rib Side Slit Bodycon Midi Dress",
+    "description": "White Rib Side Slit Bodycon Midi Dress in soft cotton-poly rib knit with round neck and full sleeves.",
+    "price": 599,
+    "stock": 16,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Lost World Oversized T-shirt",
+    "description": "240 GSM 100% Cotton oversized graphic tee in Green from the Creatures of Paradise collection.",
+    "price": 999,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Grey Fine Stripe - Corduroy Pant",
+    "description": "Breathable 100% cotton corduroy trousers in Grey fine stripe with signature ribbed weave and structured fit.",
+    "price": 1099,
+    "stock": 16,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Majestic Sun Swanwhite All Over Print Oversized Exclusive Shirt",
+    "description": "Nylon Viscose camp-collar oversized half-sleeve shirt in Swanwhite with all-over print.",
+    "price": 1491,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Shadow Curve Barrel Fit Jeans",
+    "description": "80% Cotton 20% Recycled Cotton barrel-fit jeans in Black.",
+    "price": 1999,
+    "stock": 15,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Becoming Graphic Print Oversized T-Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1199,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Memes & Money Cap",
+    "description": "220 GSM 100% Cotton streetwear cap in Blue by Bonkers Corner.",
+    "price": 799,
+    "stock": 20,
+    "category": "accessories",
+    "subCategory": "caps",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1622434641406-a158123450f9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "Free Size"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Navy Parallel Line Checks - Full Sleeve Shirt",
+    "description": "Soft breathable casual cotton shirt in Navy parallel line checks with classic collar, button-down front, and chest pocket.",
+    "price": 1099,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Olive Velvet Puff Sleeves Bodycon Dress",
+    "description": "Olive Velvet Puff Sleeves Bodycon Dress with square neck, diamante detail, and above-knee slim fit.",
+    "price": 749,
+    "stock": 14,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XXL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Green & Cream Vertical Pinstripe Shirt",
+    "description": "Color : Green & Cream Fabric : 54% Cotton,32% Excel,14% Linen Fit : Slim Fit Collar : Spread Collar Design Sleeves : Long sleeves with Buttoned Cuff Pattern : Woven Multicolor Vertical Pinstripes Pocket: Patch chest pocket with Metallic Bra",
+    "price": 1439,
+    "stock": 16,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Twistbar Chain",
+    "description": "Stainless steel pendant chain with twistbar motif and hook lock closure.",
+    "price": 799,
+    "stock": 15,
+    "category": "accessories",
+    "subCategory": "chains",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Stainless Steel)"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Light Yellow Structured Cotton Shirt",
+    "description": "Light Yellow Structured Cotton Shirt in Yellow by Powerlook.",
+    "price": 1499,
+    "stock": 16,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Black Leather-Style Harrington Jacket",
+    "description": "Color : Black Material : 100% Polyester Fit : Regular fit Collar : Spread collar Style : Leather-style Jacket Pattern : Solid textured finish Closure : Front zipper closure Sleeves : Full sleeves with buttoned cuffs Pockets : Two Side Welt ",
+    "price": 3999,
+    "stock": 19,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1608063615781-e2ef8c73d114?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Polaroid Collage Print Oversized T-Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1299,
+    "stock": 19,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "For the Roots Jacket",
+    "description": "380 GSM heavyweight 100% Cotton relaxed-fit jacket in Grey from Culture Corner.",
+    "price": 2199,
+    "stock": 12,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1608063615781-e2ef8c73d114?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Green Extra Baggy Fit Cargo Pants",
+    "description": "Green Extra Baggy Fit Cargo Pants in Green by Powerlook.",
+    "price": 1799,
+    "stock": 17,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Pink Velvet Puff Sleeves Bodycon Dress",
+    "description": "Pink Velvet Puff Sleeves Bodycon Dress with square neck, diamante detail, and above-knee slim fit.",
+    "price": 749,
+    "stock": 14,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XXL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Ash Grey Fine Stripe - Corduroy Pant",
+    "description": "Breathable 100% cotton corduroy trousers in Ash Grey fine stripe with signature ribbed weave and structured fit.",
+    "price": 1099,
+    "stock": 16,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Light Pink Solid Crew Neck Sweatshirt",
+    "description": "Product Type : Sweatshirt Color: Light Pink Material : 55% Polyester, 40% Cotton & 5% Spandex Pattern : Solid Fit: Relaxed Fit Closure : Pull-on Neck : Crew Neck with ribbed collar Sleeves : Full sleeves with Ribbed Cuffs Hem: Ribbed hem fo",
+    "price": 2799,
+    "stock": 14,
+    "category": "knitwear",
+    "subCategory": "sweatshirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Castle Rock Track Pants",
+    "description": "340 GSM 60% Cotton 40% Polyester relaxed track pants in Olive.",
+    "price": 1299,
+    "stock": 15,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Brown Washed Structured Henley T-Shirt",
+    "description": "Brown Washed Structured Henley T-Shirt in Brown by Powerlook.",
+    "price": 1499,
+    "stock": 17,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Blue Contrast Stitch Cargo Jeans",
+    "description": "Blue Contrast Stitch Cargo Jeans in stretch denim with straight fit and front dart detail.",
+    "price": 749,
+    "stock": 15,
+    "category": "womenswear",
+    "subCategory": "trousers",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-MotifsPlacement Print Oversized T-Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1199,
+    "stock": 20,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Classic Rebel Dark Indigo Denim Jacket",
+    "description": "Regular-fit 100% Cotton denim jacket in Dark Indigo with classic collar neck and full sleeves.",
+    "price": 1799,
+    "stock": 18,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1608063615781-e2ef8c73d114?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Mustard Yellow Checks - Full Sleeve Shirt",
+    "description": "Soft breathable casual cotton shirt in Mustard Yellow checks with classic collar, button-down front, and functional chest pocket.",
+    "price": 1099,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Divine Skull Cross Chain",
+    "description": "Silver-finish stainless steel pendant necklace with sculpted cross-and-skull detailing.",
+    "price": 799,
+    "stock": 14,
+    "category": "accessories",
+    "subCategory": "chains",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Silver)"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Midnight Garden White All Over Print Oversized Exclusive Shirt",
+    "description": "Nylon Viscose camp-collar oversized half-sleeve shirt in White with botanical Midnight Garden print.",
+    "price": 1491,
+    "stock": 15,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Blue Broad Collar Crop Tencel Top",
+    "description": "100% Cotton Tencel broad-collar boxy crop top in Blue with delicate embroidery detail.",
+    "price": 509,
+    "stock": 18,
+    "category": "womenswear",
+    "subCategory": "tops",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Khaki Solid Cotton Regular Fit Shirt",
+    "description": "Color : Khaki Fabric : 100% Cotton Fit : Regular Fit Pattern : Solid Collar : Spread Collar Design Sleeves : Long sleeves with Buttoned Cuff Pocket: Patch chest pocket with Metallic Brand logo detail Hem : A curved hem provides a clean fini",
+    "price": 1609,
+    "stock": 17,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Fight The Limits Red Printed Graphic Patch Oversized Exclusive Hoodie",
+    "description": "Heavyweight fleece oversized hoodie with graphic puff print and hooded neck.",
+    "price": 1699,
+    "stock": 15,
+    "category": "knitwear",
+    "subCategory": "hoodies",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1542406775-ade58c52d2e4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Blue Textured Knit Inverted T-Shirt",
+    "description": "Blue Textured Knit Inverted T-Shirt in Blue by Powerlook.",
+    "price": 1399,
+    "stock": 19,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Blue Maze - Corduroy Pant",
+    "description": "Breathable cotton corduroy trousers in Blue Maze print with signature ribbed weave and smart structured silhouette.",
+    "price": 1399,
+    "stock": 14,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Zen State Embroidered Oversized T-Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1199,
+    "stock": 14,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Blue Horizon Jeans",
+    "description": "100% Cotton washed denim jeans in Blue by Bonkers Corner.",
+    "price": 1799,
+    "stock": 16,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Orange Vertical Pinstripe Regular Fit Shirt",
+    "description": "Color : Orange Fabric : 100% Cotton Fit : Regular Fit Pattern : Vertical Pinstripes Collar : Button-Down Collar Design Sleeves : Long sleeves with Buttoned Cuff Pocket: Patch chest pocket with Metallic Brand logo detail Hem : A curved hem p",
+    "price": 2299,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Maroon Velvet Waist Cut Out Bodycon Midi Dress",
+    "description": "Maroon Velvet Waist Cut Out Bodycon Midi Dress with sweetheart neckline and sleeveless slim fit.",
+    "price": 569,
+    "stock": 14,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Pink Washed Structured Shirt",
+    "description": "Pink Washed Structured Shirt in Pink by Powerlook.",
+    "price": 1399,
+    "stock": 20,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Light Green Solid Crew Neck Sweatshirt",
+    "description": "Product Type : Sweatshirt Color: Light Green Material : 55% Polyester, 40% Cotton & 5% Spandex Pattern : Solid Fit: Relaxed Fit Closure : Pull-on Neck : Crew Neck with ribbed collar Sleeves : Full sleeves with Ribbed Cuffs Hem: Ribbed hem f",
+    "price": 2799,
+    "stock": 15,
+    "category": "knitwear",
+    "subCategory": "sweatshirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1542406775-ade58c52d2e4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Mud Brown Self Pattern Stripes - Full Sleeve Shirt",
+    "description": "Soft breathable casual cotton shirt in Mud Brown self-pattern stripes with classic collar, button-down front, and chest pocket.",
+    "price": 1099,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Shenron Dragon Bracelet",
+    "description": "Black stainless steel patterned statement bracelet for standalone or stacked styling.",
+    "price": 440,
+    "stock": 20,
+    "category": "accessories",
+    "subCategory": "bracelets",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1622434641406-a158123450f9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Black)"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Solar Spirit Maroon All Over Print Oversized Exclusive Shirt",
+    "description": "Nylon Viscose camp-collar oversized half-sleeve shirt in Maroon with Solar Spirit all-over print.",
+    "price": 1491,
+    "stock": 16,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Natural Linen Blend Pants",
+    "description": "Natural Linen Blend Pants in White by Powerlook.",
+    "price": 1699,
+    "stock": 19,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Quiet Riots Box Fit Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1599,
+    "stock": 19,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Lost World Oversized T-shirt (Women)",
+    "description": "Women's 240 GSM 100% Cotton oversized graphic tee in Green from the Creatures of Paradise collection.",
+    "price": 999,
+    "stock": 18,
+    "category": "womenswear",
+    "subCategory": "tops",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Brown Washed Applique T-Shirt",
+    "description": "Brown Washed Applique T-Shirt in Brown by Powerlook.",
+    "price": 1099,
+    "stock": 21,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Brown Zari Velvet Straight Kurta Set With WaistCoat",
+    "description": "Brown Zari Velvet straight-fit kurta set with matching embroidered waistcoat for festive occasions.",
+    "price": 1799,
+    "stock": 12,
+    "category": "womenswear",
+    "subCategory": "kurtas",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Midnight Sakura Box Fit Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1399,
+    "stock": 20,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Cream - 2 way stretch - COTTON LINEN PANT",
+    "description": "Breathable 2-way stretch cotton linen pants in Cream with a soft airy feel and modern tailored silhouette.",
+    "price": 1099,
+    "stock": 20,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Embroidered Patch Oversized Sweatshirt (Blue)",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1699,
+    "stock": 18,
+    "category": "knitwear",
+    "subCategory": "sweatshirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Dark Mustard Cotton Slim Fit Shirt",
+    "description": "Color : Dark Mustard Fabric : 97% Cotton,3% Lycra Fit : Slim Fit Pattern : Solid Collar : Button-Down Collar Design Sleeves : Long Sleeves with Buttoned Cuffs Pocket : Chest pocket with Metal bear logo Hem : Curved hem for a refined, polish",
+    "price": 1519,
+    "stock": 19,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Pink Snake Print Front Tie Shirt Dress",
+    "description": "Pink Snake Print Front Tie Shirt Dress in poly moss with spread collar and regular fit.",
+    "price": 689,
+    "stock": 15,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Ice Fade Jorts",
+    "description": "100% Cotton ice-fade denim jorts in Blue by Bonkers Corner.",
+    "price": 1499,
+    "stock": 16,
+    "category": "tailoring",
+    "subCategory": "shorts",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Jungle Green Mesh Print-Full-Stain Proof",
+    "description": "Stain-proof 100% cotton slim-fit shirt in Jungle Green with water-repellent finish, spread collar, full sleeves, and curved hem.",
+    "price": 999,
+    "stock": 15,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Bold Swirl Bracelet",
+    "description": "Multi-strand wrap-around faux leather and stainless steel bracelet with magnetic lock clasp.",
+    "price": 549,
+    "stock": 18,
+    "category": "accessories",
+    "subCategory": "bracelets",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Faux Leather)"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Beige Structured Shirt",
+    "description": "Beige Structured Shirt in Beige by Powerlook.",
+    "price": 1299,
+    "stock": 22,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Fahh Black Cap",
+    "description": "220 GSM 100% Cotton streetwear cap in Black by Bonkers Corner.",
+    "price": 799,
+    "stock": 20,
+    "category": "accessories",
+    "subCategory": "caps",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1622434641406-a158123450f9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "Free Size"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Crinkle Textured Loop Button Box Fit Shirt",
+    "description": "Textured crinkle fabric meets relaxed elegance in this box-fit shirt, featuring an open Cuban collar and classic full sleeves. Masterfully spun from 71% Viscose 15% Linen 14% Nylon, it delivers unbeatable breathability and airy drape. Accen",
+    "price": 1399,
+    "stock": 14,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Green Solid Crew Neck Sweatshirt",
+    "description": "Product Type : Sweatshirt Color: Green Material : 55% Polyester, 40% Cotton & 5% Spandex Pattern : Solid Fit: Relaxed Fit Closure : Pull-on Neck : Crew Neck with ribbed collar Sleeves : Full sleeves with Ribbed Cuffs Hem: Ribbed hem for add",
+    "price": 2799,
+    "stock": 16,
+    "category": "knitwear",
+    "subCategory": "sweatshirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "For the Roots Jacket (Women)",
+    "description": "Women's 380 GSM heavyweight 100% Cotton relaxed-fit jacket in Grey from Culture Corner.",
+    "price": 2199,
+    "stock": 12,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1520975958225-5f5f6f6f3d3b?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Black Satin Shirt With Lounge Pants",
+    "description": "Black Satin Shirt with matching lounge pants in comfort fit with cutaway collar and button closure.",
+    "price": 959,
+    "stock": 14,
+    "category": "womenswear",
+    "subCategory": "co-ords",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Pick any 3 | Regular Fit Printed T-shirt Combo",
+    "description": "Pack of 3 regular-fit 100% Cotton round-neck printed t-shirts for everyday wear.",
+    "price": 996,
+    "stock": 30,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.5,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "White - 2 way stretch - COTTON LINEN PANT",
+    "description": "Breathable 2-way stretch cotton linen pants in White with a soft airy feel and modern tailored silhouette.",
+    "price": 1099,
+    "stock": 20,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Pagoda Scenic Print Box Fit Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1599,
+    "stock": 15,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Mauve Rib High Neck Top",
+    "description": "Mauve Rib High Neck Top in stretch rib knit with full sleeves and concealed shoulder zipper.",
+    "price": 449,
+    "stock": 18,
+    "category": "womenswear",
+    "subCategory": "tops",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Grey & Cream Woven Check Slim Fit Shirt",
+    "description": "Color : Grey & Cream Fabric : 100% Cotton Fit : Slim Fit Pattern : Woven Checkered Design Collar : Button-Down Collar Design Sleeves : Long sleeves with Buttoned Cuff Pocket: Patch chest pocket with Metallic Brand logo detail Hem : A curved",
+    "price": 1439,
+    "stock": 20,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Contrast Piping Baggy Joggers (Black)",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1699,
+    "stock": 16,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Brown Checks Jacquard T-Shirt",
+    "description": "Brown Checks Jacquard T-Shirt in Brown by Powerlook.",
+    "price": 1399,
+    "stock": 15,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Mini Marble Beads Bracelet",
+    "description": "Grey marble-bead bracelet accented with stainless steel hardware.",
+    "price": 549,
+    "stock": 20,
+    "category": "accessories",
+    "subCategory": "bracelets",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Grey)"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Dark Wine Mesh Print -Full-Stain Proof",
+    "description": "Stain-proof 100% cotton slim-fit shirt in Dark Wine with water-repellent finish, spread collar, full sleeves, and curved hem.",
+    "price": 999,
+    "stock": 15,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Classic Rebel Black Denim Jacket",
+    "description": "Regular-fit 100% Cotton denim jacket in Black with classic collar neck and full sleeves.",
+    "price": 1799,
+    "stock": 18,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1608063615781-e2ef8c73d114?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Black Linen Blend Pants",
+    "description": "Black Linen Blend Pants in Black by Powerlook.",
+    "price": 1699,
+    "stock": 21,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Fine Stripe Black Cotton Shirt",
+    "description": "110 GSM 100% Cotton relaxed-fit full-sleeve striped shirt in Black.",
+    "price": 1599,
+    "stock": 15,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Brown Velvet Ruched Short Bodycon Dress",
+    "description": "Brown Velvet Ruched Short Bodycon Dress with high neck, full sleeves, and zipper closure.",
+    "price": 749,
+    "stock": 14,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Von Dutch Badge Baggy Jeans",
+    "description": "80% Cotton 20% Recycled Cotton Blackwash baggy jeans with Von Dutch badge detailing.",
+    "price": 1799,
+    "stock": 14,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Patchwork Motifs Box Fit Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1599,
+    "stock": 16,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Black Oversized Crew Neck Sweatshirt",
+    "description": "Product Type : Sweatshirt Color: Black Material : 100% Cotton Fit: Oversized Fit Neck: Crew Neck with ribbed collar band Pattern: Solid with a four-point star \"B\" graphic Hem & Cuffs: Ribbed hem Closure: Pullover style for easy wear Sleeves",
+    "price": 2799,
+    "stock": 17,
+    "category": "knitwear",
+    "subCategory": "sweatshirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Beige Striped Printed Shirt",
+    "description": "Beige Striped Printed Shirt in Beige by Powerlook.",
+    "price": 1299,
+    "stock": 16,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Grey - 2 way stretch - COTTON LINEN PANT",
+    "description": "Breathable 2-way stretch cotton linen pants in Grey with a soft airy feel and modern tailored silhouette.",
+    "price": 1099,
+    "stock": 20,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Blue Solid Slim Fit Button-Down Shirt",
+    "description": "Color : Blue Fabric : 55% Cotton,45% Polyester Fit : Slim Fit Pattern : Solid Collar : Button-Down Collar Design Sleeves : Long sleeves with Buttoned Cuff Pocket : Chest pocket with Metallic bear logo Hem : A curved hem provides a clean fin",
+    "price": 1439,
+    "stock": 12,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Pink Velvet Front Embroidered Straight Kurta",
+    "description": "Pink Velvet straight-fit festive kurta with round neck, 3/4th sleeves, and front embroidery.",
+    "price": 659,
+    "stock": 14,
+    "category": "womenswear",
+    "subCategory": "kurtas",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Green Checked Flannel Overshirt",
+    "description": "Color : Green Fabric : 100% Cotton Fit : Oversize Fit Pattern : Plaid Woven Check Collar : Spread Collar Design Sleeves : Long Sleeves with Buttoned Cuffs Pocket: Patch chest pocket with Metallic Bear logo detail Hem : A curved hem provides",
+    "price": 1519,
+    "stock": 15,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1520975958225-5f5f6f6f3d3b?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Mix Bead Bracelet",
+    "description": "Vintage-inspired dark brown mixed-bead bracelet with stainless steel clasp.",
+    "price": 549,
+    "stock": 18,
+    "category": "accessories",
+    "subCategory": "bracelets",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Dark Brown)"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Pick any 3 | Regular Fit Plain T-shirt Combo",
+    "description": "Pack of 3 regular-fit 100% Cotton round-neck solid plain t-shirts.",
+    "price": 996,
+    "stock": 32,
+    "category": "shirting",
+    "subCategory": "t-shirts",
+    "brand": "Veirdo",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Von Dutch Stamp Denim Jorts",
+    "description": "100% Cotton Blue denim jorts with Von Dutch stamp detailing.",
+    "price": 1599,
+    "stock": 14,
+    "category": "tailoring",
+    "subCategory": "shorts",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Tiger Bloom Box Fit Shirt",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1399,
+    "stock": 17,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Basic Blue Wide Leg Extended Bottom Jeans",
+    "description": "100% Cotton Blue wide-leg denim jeans with comfort fit and extended bottom.",
+    "price": 719,
+    "stock": 16,
+    "category": "womenswear",
+    "subCategory": "trousers",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Yellow Structured Cotton Shirt",
+    "description": "Yellow carries the warmth in this shirt, and the structured cut gives it a more defined look than a loose, slouchy one. It’s made from cotton, so it has the familiar, natural feel people expect from a cotton shirt. It’s a shirt that brings ",
+    "price": 1299,
+    "stock": 17,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Pretty Icon Regular Fit T-shirt",
+    "description": "Women's 240 GSM 100% Cotton regular-fit tee in Pink from Bonkers x Anushka Sen.",
+    "price": 499,
+    "stock": 22,
+    "category": "womenswear",
+    "subCategory": "tops",
+    "brand": "Bonkers Corner",
+    "images": [
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Navy & White Mini Checks -Full-Bamboo Linen",
+    "description": "Slim-fit bamboo linen casual shirt in Navy & White mini checks with spread collar, long sleeves, curved hem, and single patch pocket.",
+    "price": 999,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "linen",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Hexa Beads Bracelet",
+    "description": "Faceted black hexa-bead bracelet finished with stainless steel detailing.",
+    "price": 440,
+    "stock": 22,
+    "category": "accessories",
+    "subCategory": "bracelets",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "One Size (Black)"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Off White & Blue Tartan Checks Slim Fit Shirt",
+    "description": "Color : Off White & Blue Fabric : 99% Cotton,1% Spandex Fit : Slim Fit Pattern : Tartan Checks Collar : Spread Collar Design Sleeves : Long Sleeves with Buttoned Cuffs Pocket : Patch pocket with Metal bear logo Wash Care : Machine wash cold",
+    "price": 1519,
+    "stock": 13,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Pistah Green - 2 way stretch - COTTON LINEN PANT",
+    "description": "Breathable 2-way stretch cotton linen pants in Pistah Green with a soft airy feel and modern tailored silhouette.",
+    "price": 1099,
+    "stock": 20,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Abstract Box Fit Shirt (Grey)",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1399,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women Rose Pink High Neck Shoulder Cut Out Midi Dress",
+    "description": "Rose Pink High Neck Shoulder Cut Out Midi Dress in rib knit with slim fit and side slit.",
+    "price": 599,
+    "stock": 16,
+    "category": "womenswear",
+    "subCategory": "dresses",
+    "brand": "SASSAFRAS",
+    "images": [
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Multicolor Macro Checks Shirt",
+    "description": "Multicolour macro checks create a bold, oversized pattern across this woven shirt, with broad lines forming the main visual detail. The construction includes a classic collar, full sleeves and a front button closure, maintaining a tradition",
+    "price": 1399,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Dark Green Graphic Print Relaxed Hoodie",
+    "description": "Product Type : Hoodie Color: Dark Green Material: 65% Cotton & 35% Polyester Fit: Relaxed Fit Neck: Hooded Pattern: Graphic Print Hem & Cuffs: Ribbed hem Closure: Pullover style for easy wear Sleeves : Long sleeves with ribbed cuffs Pocket:",
+    "price": 3299,
+    "stock": 18,
+    "category": "knitwear",
+    "subCategory": "hoodies",
+    "brand": "The Bear House",
+    "images": [
+      "https://images.unsplash.com/photo-1542406775-ade58c52d2e4?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Black Pleated Barrel Fit Trousers",
+    "description": "Black Pleated Barrel Fit Trousers in Black by Powerlook.",
+    "price": 1699,
+    "stock": 18,
+    "category": "tailoring",
+    "subCategory": "trousers",
+    "brand": "Powerlook",
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oriental-Abstract Box Fit Shirt (Maroon)",
+    "description": "East Asian aesthetics continue to shape global fashion and contemporary streetwear. What we find particularly interesting is the effortless coexistence of tradition and modernity. With the Oriental Edit, we wanted to explore this contrast t",
+    "price": 1399,
+    "stock": 19,
+    "category": "shirting",
+    "subCategory": "shirts",
+    "brand": "Snitch",
+    "images": [
+      "https://images.unsplash.com/photo-1563630423918-b58f07336ac9?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Fanta Grid Stripes -Full-Bamboo Linen",
+    "description": "Lightweight slim-fit bamboo linen shirt in Fanta Grid Stripes with spread collar, full sleeves, curved hem, and single patch pocket.",
+    "price": 999,
+    "stock": 18,
+    "category": "shirting",
+    "subCategory": "linen",
+    "brand": "Blue Island",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&h=1200&q=80",
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=900&h=1200&q=80"
+    ],
+    "variants": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  }
+]
