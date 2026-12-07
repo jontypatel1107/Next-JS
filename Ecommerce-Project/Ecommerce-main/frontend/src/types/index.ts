@@ -1,0 +1,110 @@
+export type UserRole = "USER" | "ADMIN";
+
+export type OrderStatus =
+  | "PENDING"
+  | "CONFIRMED"
+  | "SHIPPED"
+  | "DELIVERED"
+  | "CANCELLED"
+  | "REJECTED"
+  | "RETURN_REQUESTED"
+  | "RETURNED"
+  | "RETURN_REJECTED";
+
+export interface IStatusHistoryEntry {
+  status: OrderStatus;
+  changedBy: string;
+  role: UserRole;
+  note?: string;
+  changedAt: string;
+}
+
+export interface IShippingAddress {
+  fullName: string;
+  phone: string;
+  addressLine: string;
+  city: string;
+  state: string;
+  pincode: string;
+}
+
+export interface IProductDTO {
+  _id: string;
+  name: string;
+  description: string;
+  price: number;
+  stock: number;
+  category: string;
+  subCategory: string;
+  brand: string;
+  images: string[];
+  variants: string[];
+  rating: number;
+  numReviews: number;
+  isActive: boolean;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface ICartItemDTO {
+  productId: string;
+  name: string;
+  price: number;
+  image: string;
+  variant: string;
+  quantity: number;
+  stock: number;
+}
+
+export interface IOrderItemDTO {
+  product: string;
+  name: string;
+  image: string;
+  price: number;
+  variant: string;
+  quantity: number;
+}
+
+export interface IOrderDTO {
+  _id: string;
+  orderNumber: string;
+  user:
+    | string
+    | {
+        _id: string;
+        name: string;
+        email: string;
+      };
+  items: IOrderItemDTO[];
+  shippingAddress: IShippingAddress;
+  subtotal: number;
+  shippingFee: number;
+  total: number;
+  paymentMethod: "COD";
+  status: OrderStatus;
+  statusHistory: IStatusHistoryEntry[];
+  deliveredAt?: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface IReviewDTO {
+  _id: string;
+  product: string;
+  user: {
+    _id: string;
+    name: string;
+    image?: string;
+  };
+  rating: number;
+  comment: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface ActionResult<T = unknown> {
+  success: boolean;
+  message: string;
+  fieldErrors?: Record<string, string[] | undefined>;
+  data?: T;
+}
