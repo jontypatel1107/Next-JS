@@ -1,14 +1,6 @@
-<div align="center">
-  <img src="docs/kora-header.svg" alt="Kora & Loom" width="100%" />
-</div>
+# Thread & Form — Full-Stack Next.js E-Commerce Storefront & Admin Console
 
-<p align="center">
-  <img src="docs/section-divider.svg" alt="" width="100%" />
-</p>
-
-# Kora & Loom — Full-Stack Next.js E-Commerce Storefront & Admin Console
-
-**Kora & Loom** is a full-stack contemporary apparel storefront and operations console built with **Next.js App Router**, **TypeScript**, **Tailwind CSS**, **MongoDB + Mongoose**, **Auth.js (NextAuth)**, and **Zustand**.
+**Thread & Form** is a full-stack contemporary apparel storefront and operations console built with **Next.js App Router**, **TypeScript**, **Tailwind CSS**, **MongoDB + Mongoose**, **Auth.js (NextAuth)**, and **Zustand**.
 
 ---
 
@@ -32,7 +24,7 @@
 - **Verified Buyer Reviews**: Only customers with a `DELIVERED` order containing the product can create, edit, or delete their review (one review per user per product), automatically recalculating product `rating` and `numReviews`.
 
 ### Admin Operations Console (`/admin`)
-- **Distinct Operations UI**: Dark obsidian-navy sidebar + cool slate workspace visually separated from the alabaster/emerald storefront.
+- **Distinct Operations UI**: Dark charcoal sidebar + warm porcelain workspace with terracotta accents, visually separated from the storefront.
 - **Dashboard (`/admin`)**: Server-side MongoDB aggregation (`countDocuments`, `$match`, `$group`) for order pipeline metrics, **Revenue Ledger** cards (**Today**, **Yesterday**, **This Week**, **Last Week**, **All-Time Net**) inside `<Suspense>`, **7-Day Revenue Pulse** chart, recent orders, and low-stock alerts (`stock <= 5`).
 - **Orders Management (`/admin/orders`, `/admin/orders/[id]`)**: Opens on `PENDING` orders by default, status tabs, search by order number, customer name, or customer email, pagination, and controlled action buttons showing only valid next transitions.
 - **Products Management (`/admin/products`, `/new`, `/[id]/edit`)**: Search, category filters, pagination, React Hook Form + Zod create/edit forms, soft-delete archival (`isActive: false`) when linked to existing orders, and on-demand `revalidatePath()` updates.
@@ -62,9 +54,10 @@
    cd frontend
    npm install
    ```
-2. **Configure environment variables**: copy `frontend/.env.example` to `frontend/.env.local` and fill in your values:
+2. **Configure environment variables**: copy `frontend/.env.example` to `frontend/.env` (or `frontend/.env.local`) and fill in your values:
    - `MONGODB_URI` — MongoDB Atlas or local MongoDB connection string
    - `AUTH_SECRET` — random secret for Auth.js JWT signing
+   - `NEXTAUTH_URL` — `http://localhost:3000` locally, or your deployed site URL in production
    - `AUTH_GOOGLE_ID` — Google OAuth Client ID (optional for Google login)
    - `AUTH_GOOGLE_SECRET` — Google OAuth Client Secret (optional for Google login)
 3. **Seed the database** (creates products from `backend/data/product.json` + test admin & customer users):
@@ -85,10 +78,6 @@
 ---
 
 ## Order Status Transition Table
-
-<p align="center">
-  <img src="docs/order-flow.svg" alt="Order Status &amp; Revenue Ledger Flow" width="100%" />
-</p>
 
 Enforced on both the server (`backend/lib/order-status.ts`) and UI:
 
