@@ -2,6 +2,11 @@
 
 FreelanceFlow is a full-stack, enterprise-grade freelancer workspace built with Next.js (App Router, TypeScript, Tailwind CSS), Node.js, Express.js, and MongoDB with Mongoose. It centralizes client relationships, project scopes, task tracking, deliverable approvals, payment invoicing, and real-time dashboard analytics.
 
+## Live Deployment
+
+- **Frontend (Vercel)**: https://next-js-pi-indol.vercel.app/
+- **Backend API (Render)**: https://next-js-eivs.onrender.com/api
+
 ---
 
 ## 1. Project Architecture & Folder Structure
