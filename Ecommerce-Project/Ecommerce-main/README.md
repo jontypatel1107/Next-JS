@@ -2,6 +2,10 @@
 
 **Thread & Form** is a full-stack contemporary apparel storefront and operations console built with **Next.js App Router**, **TypeScript**, **Tailwind CSS**, **MongoDB + Mongoose**, **Auth.js (NextAuth)**, and **Zustand**.
 
+## Live Deployment
+
+- **Live Storefront & Admin (Vercel)**: https://next-js-io8h.vercel.app/
+
 ---
 
 ## Implemented Features
